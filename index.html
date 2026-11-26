@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#10110f">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Keroles Abram, freelance Social Media Manager and Content Strategist based in Egypt, working with international clients across Facebook, Instagram and TikTok.">
+  <meta name="author" content="Keroles Abram">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Keroles Abram | Social Media Manager">
+  <meta property="og:description" content="Social media management, content strategy and creative production.">
+
+  <title>Keroles Abram | Social Media Manager</title>
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310110f'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial' font-size='28' font-weight='700' fill='%23c6aa7d'%3EKA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    // If script.js fails to load, the whole site is shown as one normal page.
+    document.documentElement.classList.add("js");
+    window.siteFailSafe = setTimeout(function () {
+      document.documentElement.classList.remove("js");
+    }, 4000);
+  </script>
+</head>
+
+<body>
+
+  <!-- ICONS -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 9v12"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M8 15h3"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.7-4.9A8 8 0 1 1 21 12Z"/><path d="M9 12h6"/></symbol>
+    <symbol id="i-growth" viewBox="0 0 24 24"><path d="M4 20h16M5 15l5-5 4 3 6-7M15 6h5v5"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4 18-7Z"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M10 10h4v4h-4zM9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l4-1L19 8a2.8 2.8 0 0 0-4-4L4 15l-1 6ZM13.500 6.500l4 4"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m10 9 5 3-5 3Z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13.500" r="3.500"/></symbol>
+    <symbol id="i-data" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M3 15h18M10 9v12"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11.500V16c3.500 3 8.500 3 12 0v-4.500M22 9v6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="loader-name">Keroles <em>Abram</em></div>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <canvas class="space" id="space" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ================= TOP BAR ================= -->
+  <header class="topbar" id="topbar">
+    <a href="#home" class="brand">Keroles <em>Abram</em></a>
+
+    <nav class="quick-links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <a href="#contact" class="nav-cta">Let's Talk</a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menu">
+        <span class="menu-label">Menu</span>
+        <span class="burger" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ================= FULL SCREEN MENU ================= -->
+  <div class="menu" id="menu">
+    <nav class="menu-inner" aria-label="All sections">
+      <ol class="menu-list">
+        <li><a href="#home"><small>01</small>Home</a></li>
+        <li><a href="#about"><small>02</small>About Me</a></li>
+        <li><a href="#experience"><small>03</small>Experience</a></li>
+        <li><a href="#services"><small>04</small>Social Media Expertise</a></li>
+        <li><a href="#skills"><small>05</small>Skills</a></li>
+        <li><a href="#projects"><small>06</small>Projects</a></li>
+        <li><a href="#gallery"><small>07</small>Creative Gallery</a></li>
+        <li><a href="#tools"><small>08</small>Tools</a></li>
+        <li><a href="#education"><small>09</small>Education</a></li>
+        <li><a href="#contact"><small>10</small>Contact</a></li>
+      </ol>
+    </nav>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ================= 01 HOME ================= -->
+    <section class="page" id="home" data-title="Home">
+
+      <div class="hero">
+        <div class="hero-content">
+          <p class="availability reveal"><span class="status-dot"></span>Available for new projects</p>
+          <p class="eyebrow reveal">Social Media Manager · Content Strategist</p>
+          <h1 class="hero-title reveal" tabindex="-1">
+            Turning ideas<br>
+            into <em>digital</em><br>
+            presence<span class="gold-dot">.</span>
+          </h1>
+          <p class="lead reveal">
+            I help businesses build a stronger online presence through strategic content,
+            thoughtful management and consistent publishing.
+          </p>
+          <div class="hero-buttons reveal">
+            <a href="#experience" class="button button-gold">Discover my work <svg class="icon"><use href="#i-arrow"/></svg></a>
+            <a href="#about" class="button button-glass">More about me <svg class="icon"><use href="#i-right"/></svg></a>
+          </div>
+        </div>
+
+        <div class="stage reveal" id="stage" aria-label="Highlights">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="rig" id="rig">
+            <div class="slab slab-back" aria-hidden="true"></div>
+            <div class="slab slab-mid" aria-hidden="true"></div>
+
+            <div class="slab slab-front">
+              <span class="slab-label">Digital Strategy</span>
+              <p class="slab-name">Keroles<em>Abram</em></p>
+              <span class="slab-foot">Facebook · Instagram · TikTok</span>
+            </div>
+
+            <div class="chip chip-one">
+              <small>Managing since</small>
+              <strong>June 2025</strong>
+            </div>
+            <div class="chip chip-two">
+              <small>Largest page audience</small>
+              <strong>63M Followers</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="explore">
+        <div class="explore-head reveal">
+          <h2>Step inside <em>the portfolio.</em></h2>
+          <p>Choose a section to explore.</p>
+        </div>
+
+        <div class="explore-grid">
+          <a class="door reveal" data-tilt href="#about"><span class="door-num">02</span><strong>About Me</strong><span>Who I am and how I work</span></a>
+          <a class="door reveal" data-tilt href="#experience"><span class="door-num">03</span><strong>Experience</strong><span>Pages and audience scale</span></a>
+          <a class="door reveal" data-tilt href="#services"><span class="door-num">04</span><strong>Social Media Expertise</strong><span>What I can do for your pages</span></a>
+          <a class="door reveal" data-tilt href="#skills"><span class="door-num">05</span><strong>Skills</strong><span>Creative and technical abilities</span></a>
+          <a class="door reveal" data-tilt href="#projects"><span class="door-num">06</span><strong>Projects</strong><span>Projects and case studies</span></a>
+          <a class="door reveal" data-tilt href="#gallery"><span class="door-num">07</span><strong>Creative Gallery</strong><span>Design, video and photography</span></a>
+          <a class="door reveal" data-tilt href="#tools"><span class="door-num">08</span><strong>Tools</strong><span>What I work with</span></a>
+          <a class="door reveal" data-tilt href="#education"><span class="door-num">09</span><strong>Education</strong><span>Academic background</span></a>
+          <a class="door door-gold reveal" data-tilt href="#contact"><span class="door-num">10</span><strong>Contact</strong><span>Start a conversation</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02 ABOUT ================= -->
+    <section class="page" id="about" data-title="About Me">
+      <div class="page-label reveal"><span>02 / About</span><i></i><span>Get to know me</span></div>
+
+      <div class="split">
+        <div class="reveal">
+          <h1 class="page-title" tabindex="-1">Not just content.<br><em>A clear direction.</em></h1>
+          <p class="text">
+            I'm Keroles Abram Refaat Saeed, a freelance Social Media Manager based in Egypt.
+            Since June 2025 I have been working with international clients, with full
+            responsibility for managing their pages.
+          </p>
+          <p class="text">
+            My approach combines planning, clear content presentation and consistent management.
+            Alongside social media, I bring skills in design, video, photography, web
+            development and data organization.
+          </p>
+          <a href="#services" class="text-link">Explore my expertise <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+
+        <div class="stack">
+          <div class="panel identity reveal" data-tilt>
+            <span class="kicker">A little about me</span>
+            <p class="identity-name">Keroles<br><em>Abram</em></p>
+            <p class="muted">Social Media Manager</p>
+            <div class="identity-foot"><span>Egypt</span><span>International clients</span></div>
+          </div>
+          <blockquote class="panel quote reveal">
+            Good content gets attention. Good strategy gives it direction.
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="panel stat reveal" data-tilt><strong>2025</strong><p>Managing pages since June</p></div>
+        <div class="panel stat reveal" data-tilt><strong><span data-count="63">63</span>M</strong><p>Largest page audience</p></div>
+        <div class="panel stat reveal" data-tilt><strong><span data-count="5">5</span></strong><p>Large pages managed</p></div>
+        <div class="panel stat reveal" data-tilt><strong><span data-count="3">3</span></strong><p>Social platforms</p></div>
+      </div>
+    </section>
+
+    <!-- ================= 03 EXPERIENCE ================= -->
+    <section class="page" id="experience" data-title="Experience">
+      <div class="page-label reveal"><span>03 / Experience</span><i></i><span>Built through practice</span></div>
+
+      <div class="intro reveal">
+        <h1 class="page-title" tabindex="-1">Experience at<br><em>different scales.</em></h1>
+        <p class="muted">Freelance work with international clients on large social media pages. Client identities remain confidential.</p>
+      </div>
+
+      <article class="panel role reveal">
+        <div class="role-top">
+          <div>
+            <span class="kicker">Professional experience</span>
+            <h2>Freelance Social Media Manager</h2>
+            <p class="muted">International clients · Facebook, Instagram, TikTok</p>
+          </div>
+          <span class="badge">Since June 2025</span>
+        </div>
+        <p class="text">As full page manager, I have handled the pages on my own, with direct responsibility for their day-to-day management.</p>
+        <ul class="check-list">
+          <li>Full page management</li>
+          <li>Content planning and strategy</li>
+          <li>Content scheduling and publishing</li>
+          <li>Audience engagement</li>
+          <li>Organic social media growth work</li>
+          <li>Account monitoring</li>
+          <li>Publishing workflow with Meta Business Suite</li>
+          <li>Digital marketing</li>
+        </ul>
+      </article>
+
+      <div class="sub-head reveal">
+        <h2>Audience scale</h2>
+        <p class="muted">Followers of the pages I have managed</p>
+      </div>
+
+      <div class="ring-block reveal">
+        <div class="ring-stage" id="ringStage" aria-hidden="true">
+          <div class="ring" id="ring">
+            <div class="ring-card"><small>Page 01</small><strong>63M</strong><span>Followers</span></div>
+            <div class="ring-card"><small>Page 02</small><strong>42M</strong><span>Followers</span></div>
+            <div class="ring-card"><small>Page 03</small><strong>23M</strong><span>Followers</span></div>
+            <div class="ring-card"><small>Page 04</small><strong>12M</strong><span>Followers</span></div>
+            <div class="ring-card"><small>Page 05</small><strong>850K</strong><span>Followers</span></div>
+          </div>
+        </div>
+
+        <div class="ring-controls">
+          <button type="button" class="round" id="ringPrev" aria-label="Previous page"><svg class="icon"><use href="#i-left"/></svg></button>
+          <p class="ring-hint">Drag to rotate</p>
+          <button type="button" class="round" id="ringNext" aria-label="Next page"><svg class="icon"><use href="#i-right"/></svg></button>
+        </div>
+
+        <ul class="audience-list" id="audienceList">
+          <li><button type="button" data-index="0"><small>01</small><strong>63M</strong><span>Followers</span></button></li>
+          <li><button type="button" data-index="1"><small>02</small><strong>42M</strong><span>Followers</span></button></li>
+          <li><button type="button" data-index="2"><small>03</small><strong>23M</strong><span>Followers</span></button></li>
+          <li><button type="button" data-index="3"><small>04</small><strong>12M</strong><span>Followers</span></button></li>
+          <li><button type="button" data-index="4"><small>05</small><strong>850K</strong><span>Followers</span></button></li>
+        </ul>
+      </div>
+
+      <p class="note reveal">These figures are the audience sizes of pages I managed. They are not growth or results attributed to my work. Client identities are kept private.</p>
+    </section>
+
+    <!-- ================= 04 EXPERTISE ================= -->
+    <section class="page" id="services" data-title="Social Media Expertise">
+      <div class="page-label reveal"><span>04 / Expertise</span><i></i><span>What I bring to the table</span></div>
+
+      <div class="intro reveal">
+        <h1 class="page-title" tabindex="-1">Strategy meets<br><em>execution.</em></h1>
+        <p class="muted">From the first idea to consistent publishing, every step should have a purpose.</p>
+      </div>
+
+      <div class="cards cards-3">
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-layout"/></svg><h2>Page Management</h2><p>Managing your social presence with a clear direction and consistent execution.</p></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-target"/></svg><h2>Content Strategy</h2><p>Structured content plans that fit your brand identity and target audience.</p></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-calendar"/></svg><h2>Scheduling &amp; Publishing</h2><p>An organized publishing calendar, prepared and scheduled in advance.</p></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-chat"/></svg><h2>Audience Engagement</h2><p>Keeping the conversation with your audience active and well looked after.</p></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-growth"/></svg><h2>Organic Growth</h2><p>Working on content and presentation to create opportunities for organic reach.</p></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-send"/></svg><h2>Digital Marketing</h2><p>Connecting social content with the wider goals of your business online.</p></article>
+      </div>
+
+      <h2 class="sub-title reveal">How I work</h2>
+      <ol class="process">
+        <li class="reveal"><span>1</span><h3>Understand</h3><p>The brand, its audience and what the page needs to achieve.</p></li>
+        <li class="reveal"><span>2</span><h3>Plan</h3><p>Content direction, topics and a publishing calendar.</p></li>
+        <li class="reveal"><span>3</span><h3>Publish</h3><p>Scheduling and posting with consistency.</p></li>
+        <li class="reveal"><span>4</span><h3>Follow up</h3><p>Engaging with the audience and monitoring the account.</p></li>
+      </ol>
+
+      <div class="platforms reveal"><span>Platforms</span><strong>Facebook</strong><strong>Instagram</strong><strong>TikTok</strong></div>
+    </section>
+
+    <!-- ================= 05 SKILLS ================= -->
+    <section class="page" id="skills" data-title="Skills">
+      <div class="page-label reveal"><span>05 / Skills</span><i></i><span>Beyond social media</span></div>
+
+      <div class="intro reveal">
+        <h1 class="page-title" tabindex="-1">More ways to<br><em>create value.</em></h1>
+        <p class="muted">Creative and technical skills that support my work as a Social Media Manager.</p>
+      </div>
+
+      <div class="cards cards-3">
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-ai"/></svg><h2>AI &amp; Automation</h2>
+          <ul class="tags"><li>AI-powered tools</li><li>AI-assisted content creation</li><li class="learning">AI Automation: currently learning</li></ul></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-code"/></svg><h2>Programming &amp; Web Development</h2>
+          <ul class="tags"><li>Website development</li><li>Programming</li></ul></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-pen"/></svg><h2>Graphic Design</h2>
+          <ul class="tags"><li>Graphic design</li><li>Creative content production</li><li>Canva</li></ul></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-film"/></svg><h2>Video Editing</h2>
+          <ul class="tags"><li>Video editing</li><li>Post-production</li><li>CapCut</li></ul></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-camera"/></svg><h2>Photography</h2>
+          <ul class="tags"><li>Photography</li><li>Creative content production</li></ul></article>
+        <article class="panel card reveal" data-tilt><svg class="card-icon"><use href="#i-target"/></svg><h2>Digital Marketing</h2>
+          <ul class="tags"><li>Content strategy</li><li>Organic growth</li><li>Audience engagement</li></ul></article>
+        <article class="panel card card-wide reveal" data-tilt><svg class="card-icon"><use href="#i-data"/></svg><h2>Data &amp; Productivity</h2>
+          <ul class="tags"><li>Microsoft Excel</li><li>Data organization</li><li>Data analysis</li></ul></article>
+      </div>
+    </section>
+
+    <!-- ================= 06 PROJECTS =================
+         EDIT HERE: each <article class="project"> is one project.
+         Change the title and the text inside <template>. Use real work only.
+         To hide a project until it is ready, add the word  hidden  to its <article> tag. -->
+    <section class="page" id="projects" data-title="Projects">
+      <div class="page-label reveal"><span>06 / Projects</span><i></i><span>Case studies</span></div>
+
+      <div class="intro reveal">
+        <h1 class="page-title" tabindex="-1">Selected<br><em>projects.</em></h1>
+        <p class="muted">Case studies are being prepared. Open a card to see its structure.</p>
+      </div>
+
+      <div class="cards cards-3">
+
+        <article class="project reveal">
+          <button type="button" class="panel project-open" data-tilt>
+            <span class="project-cover"><span>Image coming soon</span></span>
+            <span class="kicker">Social media · Placeholder</span>
+            <strong>Page Management Case Study</strong>
+            <span class="project-more">View details <svg class="icon"><use href="#i-arrow"/></svg></span>
+          </button>
+          <template>
+            <span class="kicker">Social media · Placeholder</span>
+            <h2 id="dialogTitle">Page Management Case Study</h2>
+            <h3>Overview</h3><p class="placeholder">To be added: the type of page and its goal.</p>
+            <h3>My role</h3><p class="placeholder">To be added: what I was responsible for.</p>
+            <h3>Process</h3><p class="placeholder">To be added: planning, content and publishing steps.</p>
+            <h3>Results</h3><p class="placeholder">To be added: verified results only.</p>
+          </template>
+        </article>
+
+        <article class="project reveal">
+          <button type="button" class="panel project-open" data-tilt>
+            <span class="project-cover"><span>Image coming soon</span></span>
+            <span class="kicker">Creative content · Placeholder</span>
+            <strong>Content Production Project</strong>
+            <span class="project-more">View details <svg class="icon"><use href="#i-arrow"/></svg></span>
+          </button>
+          <template>
+            <span class="kicker">Creative content · Placeholder</span>
+            <h2 id="dialogTitle">Content Production Project</h2>
+            <h3>Overview</h3><p class="placeholder">To be added: the idea behind the content.</p>
+            <h3>My role</h3><p class="placeholder">To be added: design, editing or photography work.</p>
+            <h3>Tools</h3><p class="placeholder">To be added: tools used on this project.</p>
+          </template>
+        </article>
+
+        <article class="project reveal">
+          <button type="button" class="panel project-open" data-tilt>
+            <span class="project-cover"><span>Image coming soon</span></span>
+            <span class="kicker">Web · Placeholder</span>
+            <strong>Website Project</strong>
+            <span class="project-more">View details <svg class="icon"><use href="#i-arrow"/></svg></span>
+          </button>
+          <template>
+            <span class="kicker">Web · Placeholder</span>
+            <h2 id="dialogTitle">Website Project</h2>
+            <h3>Overview</h3><p class="placeholder">To be added: what the website is for.</p>
+            <h3>My role</h3><p class="placeholder">To be added: what I designed or built.</p>
+            <h3>Link</h3><p class="placeholder">To be added: live link, if there is one.</p>
+          </template>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= 07 GALLERY =================
+         EDIT HERE: to add real work, replace the <span class="tile-empty">...</span> inside a tile with:
+           <img src="images/design-1.jpg" alt="Describe the image" loading="lazy">
+         For a video, keep a cover <img> and add this to the <button> tag:
+           data-video="videos/video-1.mp4"                                                      -->
+    <section class="page" id="gallery" data-title="Creative Gallery">
+      <div class="page-label reveal"><span>07 / Gallery</span><i></i><span>Creative work</span></div>
+
+      <div class="intro reveal">
+        <h1 class="page-title" tabindex="-1">Creative<br><em>work.</em></h1>
+        <p class="muted">A space for my design, video and photography work. Pieces will be added soon.</p>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Filter gallery">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="design" aria-pressed="false">Design</button>
+        <button type="button" data-filter="video" aria-pressed="false">Video</button>
+        <button type="button" data-filter="photo" aria-pressed="false">Photography</button>
+      </div>
+
+      <div class="gallery">
+        <button type="button" class="tile reveal" data-tilt data-cat="design"><span class="tile-empty"><svg class="card-icon"><use href="#i-pen"/></svg>Design placeholder</span></button>
+        <button type="button" class="tile reveal" data-tilt data-cat="video"><span class="tile-empty"><svg class="card-icon"><use href="#i-film"/></svg>Video placeholder</span></button>
+        <button type="button" class="tile reveal" data-tilt data-cat="photo"><span class="tile-empty"><svg class="card-icon"><use href="#i-camera"/></svg>Photo placeholder</span></button>
+        <button type="button" class="tile reveal" data-tilt data-cat="photo"><span class="tile-empty"><svg class="card-icon"><use href="#i-camera"/></svg>Photo placeholder</span></button>
+        <button type="button" class="tile reveal" data-tilt data-cat="design"><span class="tile-empty"><svg class="card-icon"><use href="#i-pen"/></svg>Design placeholder</span></button>
+        <button type="button" class="tile reveal" data-tilt data-cat="video"><span class="tile-empty"><svg class="card-icon"><use href="#i-film"/></svg>Video placeholder</span></button>
+      </div>
+    </section>
+
+    <!-- ================= 08 TOOLS ================= -->
+    <section class="page" id="tools" data-title="Tools">
+      <div class="page-label reveal"><span>08 / Tools</span><i></i><span>Tools and technologies</span></div>
+
+      <div class="intro reveal">
+        <h1 class="page-title" tabindex="-1">Tools I<br><em>work with.</em></h1>
+        <p class="muted">The tools I use for planning, creating and organizing.</p>
+      </div>
+
+      <div class="cards cards-4">
+        <div class="panel tool reveal" data-tilt><b>Meta Business Suite</b><span>Page management and publishing</span></div>
+        <div class="panel tool reveal" data-tilt><b>Canva</b><span>Graphic design</span></div>
+        <div class="panel tool reveal" data-tilt><b>CapCut</b><span>Video editing</span></div>
+        <div class="panel tool reveal" data-tilt><b>Microsoft Excel</b><span>Data and organization</span></div>
+        <div class="panel tool reveal" data-tilt><b>ChatGPT</b><span>AI assistant</span></div>
+        <div class="panel tool reveal" data-tilt><b>Google Gemini</b><span>AI assistant</span></div>
+        <div class="panel tool reveal" data-tilt><b>Claude</b><span>AI assistant</span></div>
+      </div>
+    </section>
+
+    <!-- ================= 09 EDUCATION ================= -->
+    <section class="page" id="education" data-title="Education">
+      <div class="page-label reveal"><span>09 / Education</span><i></i><span>Academic background</span></div>
+
+      <div class="intro reveal">
+        <h1 class="page-title" tabindex="-1">Learning<br><em>and growing.</em></h1>
+        <p class="muted">Studying business and information systems alongside my freelance work.</p>
+      </div>
+
+      <article class="panel education reveal" data-tilt>
+        <svg class="card-icon"><use href="#i-cap"/></svg>
+        <div>
+          <span class="kicker">Student</span>
+          <h2>Business Information Systems (BIS)</h2>
+          <p class="muted">El Shorouk Academy · Egypt</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- ================= 10 CONTACT ================= -->
+    <section class="page contact" id="contact" data-title="Contact">
+      <div class="reveal">
+        <span class="kicker">10 / Let's connect</span>
+        <h1 class="contact-title" tabindex="-1">Let's make your<br>next move <em>matter.</em></h1>
+        <p class="lead">Have a project, a page that needs a clearer direction, or a remote role? Let's talk.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a class="panel contact-card reveal" data-tilt href="mailto:kerolesabram@gmail.com">
+          <small>Email</small><strong>kerolesabram@gmail.com</strong><span>Send an email <svg class="icon"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="panel contact-card reveal" data-tilt href="https://wa.me/201016521712" target="_blank" rel="noopener noreferrer">
+          <small>WhatsApp</small><strong>+20 101 652 1712</strong><span>Open chat <svg class="icon"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+
+      <button type="button" class="button button-glass reveal" id="copyEmail" data-email="kerolesabram@gmail.com">Copy email address</button>
+      <p class="copy-status" id="copyStatus" role="status"></p>
+    </section>
+
+    <nav class="pager" id="pager" aria-label="Previous and next section">
+      <a id="pagerPrev" href="#home"><small>Previous</small><strong></strong></a>
+      <a id="pagerNext" href="#about"><small>Next</small><strong></strong></a>
+    </nav>
+
+  </main>
+
+  <footer class="site-footer">
+    <a href="#home" class="brand">Keroles <em>Abram</em></a>
+    <p>© <span id="year">2026</span> Keroles Abram</p>
+    <p>Based in Egypt</p>
+  </footer>
+
+  <dialog class="dialog" id="dialog" aria-label="Details">
+    <button type="button" class="round dialog-close" id="dialogClose" aria-label="Close"><svg class="icon"><use href="#i-close"/></svg></button>
+    <div class="dialog-body" id="dialogBody"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
